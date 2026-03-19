@@ -37,7 +37,6 @@ import { getStoredRestaurantName } from "@/lib/session";
 const menuItems = [
   { title: "Dashboard", url: "/", icon: LayoutDashboard },
   { title: "Billing", url: "/billing", icon: Receipt },
-  { title: "Payments Overview", url: "/payments-overview", icon: CreditCard },
   { title: "Payroll", url: "/payroll", icon: Users },
   { title: "Tasks", url: "/tasks", icon: BarChart3 },
   { title: "Menu Management", url: "/menu", icon: UtensilsCrossed },
